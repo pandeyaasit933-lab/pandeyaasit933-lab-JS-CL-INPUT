@@ -43,16 +43,18 @@
 
          // CODE HERE
          // Grab references to the HTML elements by their IDs
-let header = document.getElementById("header"); // Check line 15-20 for exact ID
-let input = document.getElementById("input");   // Check line 15-20 for exact ID
-let button = document.getElementById("button"); // Check line 15-20 for exact ID
+         let text = document.getElementById("text");
+          let input = document.getElementById("input");
+        let button = document.getElementById("submit");
 
-// Attach a click event listener (or assign button.onclick)
 button.onclick = function() {
     let name = input.value;
-    header.innerText = "Hello, " + name;
-};
-         
+    if (name === "") {
+        text.innerText = "Hello,";
+    } else {
+        text.innerText = "Hello, " + name;
+    }
+};    
 
          /* OPTIONAL PRACTICE: If you want more practice later, try taking multiple inputs from a user. For example,
             try taking a first and last name as input from the user. */
